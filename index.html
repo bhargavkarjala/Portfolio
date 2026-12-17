@@ -857,40 +857,31 @@ if((location.hash === '#privacy-policy' || new URLSearchParams(location.search).
       <p>© 2026 Bhargav Karjala. All rights reserved.</p>
       <a class="footer-policy-link" href="#privacy-policy">Privacy Policy</a>
     </div>
-    <div class="footer-wordmark-wrap">
-  <div class="footer-wordmark">BHARGAV</div>
-</div>
+   
+  <div class="bhargav-banner">BHARGAV</div>
 
 <style>
-  .footer-wordmark-wrap {
-    width: 100%;
-    max-width: 100%;
-    padding: 0 2vw 1rem;      /* Keeps left/right edges and bottom clear */
-    box-sizing: border-box;
-    overflow: hidden;         /* Change to 'visible' if the glow/shadow clips */
-    display: flex;
-    justify-content: center;
-  }
-
-  .footer-wordmark {
-    margin: 0;
+  .bhargav-banner {
+    width: 100vw;
+    margin-left: calc(50% - 50vw); /* Removes side gaps even inside centered containers */
+    padding: 0;
     font-weight: 900;
-    line-height: 0.9;         /* Prevents tall line-box from pushing off bottom */
-    letter-spacing: -0.04em;  /* Tightens tracking slightly so V fits comfortably */
-    white-space: nowrap;      /* Keeps it on one single line */
+    line-height: 0.85;
+    letter-spacing: -0.05em;
+    white-space: nowrap;
     text-align: center;
 
-    /* Scales fluidly across mobile, tablet, and desktop without clipping */
-    font-size: clamp(3.5rem, 17vw, 18rem);
+    /* Big edge-to-edge sizing without clipping */
+    font-size: 16.5vw;
 
-    /* Preserves your dark-to-light gradient text effect */
-    background: linear-gradient(180deg, #b8b8b8 0%, #3a3a3a 100%);
+    /* Brighter white/light top fading into a deeper dark bottom */
+    background: linear-gradient(180deg, #ffffff 0%, #9e9e9e 45%, #1c1c1c 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
   }
+   </div>
 </style>
-  </div>
 </footer>
 
 <script>
